@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive checklist of 10 phishing red flags.">
+  <title>Phishing Red Flags | CyberSafe Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">CyberSafe<span>Hub</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="passwords.html">Passwords</a></li>
+          <li><a href="phishing.html" aria-current="page">Phishing</a></li>
+          <li><a href="tips.html">Tips</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container section">
+    <h1>Phishing Red Flags Checklist</h1>
+    <p class="lead">Got a suspicious email, text or message? Tick every red flag you notice and see how risky it looks.</p>
+
+    <form id="phish-form" class="panel">
+      <fieldset>
+        <legend>Does the message...</legend>
+        <ul class="check-list">
+          <li><label><input type="checkbox" class="flag"> Create urgency or threaten consequences ("act now or your account will be closed")?</label></li>
+          <li><label><input type="checkbox" class="flag"> Come from a sender address that doesn't match the real company, or has small misspellings?</label></li>
+          <li><label><input type="checkbox" class="flag"> Use a generic greeting like "Dear customer" instead of your name?</label></li>
+          <li><label><input type="checkbox" class="flag"> Contain links whose real address (shown when you hover) differs from the text?</label></li>
+          <li><label><input type="checkbox" class="flag"> Ask for passwords, PINs, one-time codes or card details?</label></li>
+          <li><label><input type="checkbox" class="flag"> Include an unexpected attachment, especially .zip, .exe or Office files asking to "enable macros"?</label></li>
+          <li><label><input type="checkbox" class="flag"> Contain spelling, grammar or formatting mistakes unusual for the supposed sender?</label></li>
+          <li><label><input type="checkbox" class="flag"> Offer a prize, refund or deal that seems too good to be true?</label></li>
+          <li><label><input type="checkbox" class="flag"> Claim to be from your boss, bank or a government agency but contact you in an unusual way?</label></li>
+          <li><label><input type="checkbox" class="flag"> Ask you to keep it secret or bypass normal procedures, such as paying with gift cards or crypto?</label></li>
+        </ul>
+      </fieldset>
+
+      <div id="phish-result" class="result result-none" role="status" aria-live="polite">
+        Flags found: 0 of 10. Tick the boxes above to assess the message.
+      </div>
+
+      <button type="reset" id="phish-reset" class="btn btn-secondary">Clear checklist</button>
+    </form>
+
+    <div class="panel">
+      <h2 class="small-heading">If you suspect phishing</h2>
+      <ul class="tip-list">
+        <li>Don't click links or open attachments.</li>
+        <li>Contact the organisation using a phone number or website you already trust.</li>
+        <li>Report the message and delete it.</li>
+        <li>If you already entered details, change that password immediately and enable two-factor authentication.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; CyberSafe Hub. For educational purposes only.</p>
+      <p>No tracking. No cookies. Nothing you type is stored or sent anywhere.</p>
+    </div>
+  </footer>
+
+  <script src="js/password.js"></script>
+</body>
+</html>
