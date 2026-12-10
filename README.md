@@ -3,7 +3,7 @@
 A simple cybersecurity awareness website, generated with AI assistance
 and reviewed by a human.
 
-**Live site:** https://YOUR-USERNAME.github.io/cybersafe-hub/
+**Live site:** https://sanusi-ghazalli.github.io/cybersafe-hub/
 
 ## Features
 - Client-side password strength checker (no data leaves your browser)
