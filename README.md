@@ -15,7 +15,7 @@ and reviewed by a human.
 HTML5 · CSS3 · Vanilla JavaScript · GitHub Pages
 
 ## Run Locally
-    git clone https://github.com/YOUR-USERNAME/cybersafe-hub.git
+    git clone https://github.com/sanusi-ghazalli/cybersafe-hub.git
     cd cybersafe-hub
     python3 -m http.server 8000
 
