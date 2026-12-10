@@ -3,7 +3,7 @@
 ## Reporting a Vulnerability
 Please do not open a public issue for security problems.
 Use GitHub's "Report a vulnerability" button under the Security tab,
-or email: your-email@example.com
+or email: melbourney@Gmail.com
 
 You can expect a response within 7 days.
 
